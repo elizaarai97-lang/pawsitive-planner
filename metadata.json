@@ -1,0 +1,12 @@
+{
+  "name": "Pawsitive Planner",
+  "description": "A kawaii-themed student productivity app that combines task management with mood tracking and a cute virtual pet to reduce academic stress.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "short_name": "Pawsitive",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#ffd1dc",
+  "background_color": "#fff5f7"
+}

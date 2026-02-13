@@ -1,0 +1,18 @@
+
+{
+  "name": "Pawsitive Planner",
+  "short_name": "Pawsitive",
+  "description": "Kawaii student planner and mood tracker.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fff5f7",
+  "theme_color": "#ffd1dc",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3069/3069172.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
